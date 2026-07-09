@@ -1,0 +1,41 @@
+{
+  "business": {
+    "name": "Barbearia Fagner Barber",
+    "category": "hairdresser",
+    "city": "Ponta Grossa/PR",
+    "address": "Rua Mauricio Carlos Garcia, Vila Aurora e Nova Ponta Grossa, Cará-Cará, Ponta Grossa, Paraná, Região Sul, 84033-889, Brasil",
+    "phone": "+5542999242667",
+    "hours": null,
+    "socialUrl": null,
+    "sourceIndexes": [
+      2
+    ],
+    "heroImageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE9yrppZ9dxC9pw-_jT_gfJgEXDpdLSyl5dYzrm6f_Otfmu4Npk1jodhGglndjHcLRPS7gVjnTr7xi5B8WCBQTNkFCHg-9oBWpDWrq4KR9AEXKSmwD7wX7uB1wggGlrcTiTNngqt9CZjNdo=w1400-h900-k-no",
+    "logoUrl": null,
+    "primaryColor": "#8B4513",
+    "accentColor": "#FFD700",
+    "backgroundColor": "#FFFFFF",
+    "tagline": "Corte e barba",
+    "summary": "Barbearia que oferece corte e barba",
+    "services": [
+      "Corte",
+      "Barba"
+    ],
+    "differentiators": [
+      "Profissionais experientes"
+    ],
+    "cta": "Agende um horário",
+    "websiteCheck": "Nenhum site próprio oficial foi identificado nas consultas e fontes selecionadas; a conclusão deve ser revista antes de contato comercial."
+  },
+  "sources": [
+    {
+      "title": "Barbearia Fagner Barber - estabelecimento local verificado",
+      "url": "https://www.google.com/maps/search/?api=1&query=Barbearia%20Fagner%20Barber%20Ponta%20Grossa%20PR",
+      "snippet": "Nome: Barbearia Fagner Barber. Categoria: hairdresser. Endereco: Barbearia Fagner Barber, Rua Mauricio Carlos Garcia, Vila Aurora e Nova Ponta Grossa, Cará-Cará, Ponta Grossa, Paraná, Região Sul, 84033-889, Brasil. Telefone: +5542999242667. Coordenadas: -25.1276484, -50.1267704. Presenca externa identificada: https://topsalao.com/?id=88034. Cadastro cartografico complementar: https://www.openstreetmap.org/node/11486084841.",
+      "excerpt": "Nome: Barbearia Fagner Barber. Categoria: hairdresser. Endereco: Barbearia Fagner Barber, Rua Mauricio Carlos Garcia, Vila Aurora e Nova Ponta Grossa, Cará-Cará, Ponta Grossa, Paraná, Região Sul, 84033-889, Brasil. Telefone: +5542999242667. Coordenadas: -25.1276484, -50.1267704. Presenca externa identificada: https://topsalao.com/?id=88034. Cadastro cartografico complementar: https://www.openstreetmap.org/node/11486084841.",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE9yrppZ9dxC9pw-_jT_gfJgEXDpdLSyl5dYzrm6f_Otfmu4Npk1jodhGglndjHcLRPS7gVjnTr7xi5B8WCBQTNkFCHg-9oBWpDWrq4KR9AEXKSmwD7wX7uB1wggGlrcTiTNngqt9CZjNdo=w1400-h900-k-no",
+      "sourceType": "web"
+    }
+  ],
+  "researchedAt": "2026-06-24T00:32:53.206Z"
+}
